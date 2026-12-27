@@ -1,7 +1,8 @@
 {
   "name": "react-native-id3-editor",
   "version": "0.2.0",
-  "description": "Read and write music tags (title, artist, album, year, genre, track, cover) in MP3, FLAC and M4A files. Pure TypeScript, zero dependencies, works in React Native, Expo, web and Node.",
+  "description": "By CRCS Std. Read and write music tags (title, artist, album, year, genre, track, cover) in MP3, FLAC and M4A files. Pure TypeScript, zero dependencies, works in React Native, Expo, web and Node.",
+  "author": "CRCS Std.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "exports": {

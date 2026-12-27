@@ -1,5 +1,7 @@
 # react-native-id3-editor
 
+Biblioteca da **CRCS Std.** (CRCS Studio) · A **CRCS Std.** (CRCS Studio) library.
+
 Ler e gravar metatags em arquivos **MP3** (ID3v2), **FLAC** (Vorbis
 comment + bloco de capa) e **M4A** (átomos iTunes): título, artista,
 álbum, ano, gênero, faixa e capa. TypeScript puro, zero dependências,
