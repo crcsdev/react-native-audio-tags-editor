@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { detectFormat, readTags, writeTags, editTagsFile } from "../src/index.ts";
+import { detectFormat, readTags, writeTags, editTagsFile } from "../dist/index.js";
 
 const cover = { mimeType: "image/png", data: new Uint8Array([0x89,0x50,0x4e,0x47,9,8,7]) };
 const tags = { title:"Música çãõ", artist:"Artista", album:"Álbum", year:"2026", genre:"Rock", track:"3/12", cover };

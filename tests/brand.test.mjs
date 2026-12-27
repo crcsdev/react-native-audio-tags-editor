@@ -31,3 +31,15 @@ test('marca CRCS Std. presente e crcs.dev nao e mais a marca', () => {
       file + ': crcs.dev ainda como marca');
   }
 });
+
+// Regressao de renomeacao (2026-12-27): o pacote virou
+// react-native-audio-tags-editor 0.3.0 (todos os campos); o nome
+// antigo so aparece como nota de migracao/alias no README.
+test('pacote renomeado para react-native-audio-tags-editor 0.3.0', () => {
+  const pkg = JSON.parse(read('package.json'));
+  assert.equal(pkg.name, 'react-native-audio-tags-editor');
+  assert.equal(pkg.version, '0.3.0');
+  assert.ok(pkg.repository.url.includes('crcsdev/react-native-audio-tags-editor'));
+  assert.ok(read('README.md').includes('npm install react-native-audio-tags-editor'));
+  assert.ok(!read('README.md').includes('npm install react-native-id3-editor'));
+});

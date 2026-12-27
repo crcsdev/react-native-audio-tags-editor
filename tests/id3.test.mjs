@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { editId3File, readId3, writeId3 } from "../src/index.ts";
+import { editId3File, readId3, writeId3 } from "../dist/index.js";
 
 // MP3 sintetico: frames de audio falsos (sync 0xFFFB), sem tag.
 const audio = new Uint8Array(512);
