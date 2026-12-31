@@ -33,6 +33,8 @@ original bytes as `backup` for undo.
 > Renamed from `react-native-id3-editor` (up to 0.2.0) in 0.3.0;
 > the old API names keep working as aliases.
 
+[Página do projeto](https://crcsdev.github.io/react-native-audio-tags-editor/) · [Project page](https://crcsdev.github.io/react-native-audio-tags-editor/en.html) · [npm](https://www.npmjs.com/package/react-native-audio-tags-editor)
+
 ## Install
 
 ```sh
